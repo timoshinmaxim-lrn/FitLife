@@ -9,6 +9,7 @@ user_age = int(input('Введите Ваш возраст '))
 
 # Константа расчёта единицы воды на кг
 WATER_PER_KG = 30
+ML_IN_LITER = 1000
 
 # Переменная ввода веса пользователя и приведение к числу с плавающей точкой
 user_weight = float(input('Введите вес в килограммах '))
@@ -26,11 +27,11 @@ bmi_rounded = round(bmi, 1)
 water_needed_ml = user_weight * WATER_PER_KG
 
 # Подсчёт количества необходимой воды из милилитров в литры
-water_needed_l = water_needed_ml / 1000
+water_needed_l = water_needed_ml / ML_IN_LITER
 
 
 # Вывод результата
-print(f"Отчет для пользователя: {user_name} ({user_age} г.)")
-print(f"Твой Индекс Массы Тела:: {bmi_rounded}")
-print(f"Рекомендуемая норма воды: {water_needed_l} л. в день")
-print("Расчет окончен. Будьте здоровы!")
+print(f'Отчет для пользователя: {user_name} ({user_age} г.)')
+print(f'Твой Индекс Массы Тела:: {bmi_rounded}')
+print(f'Рекомендуемая норма воды: {water_needed_l} л. в день')
+print('Расчет окончен. Будьте здоровы!')
